@@ -38,19 +38,19 @@
 -
 
 main.py               # запуск 
--
+
 model.py              # цикл обучения
--
+
 game.py               # игровая логика (pygame)
--
+
 objects.py            # TrashBucket, Ball
--
+
 checkpoints/          # чекпоинты (.tar), создаётся автоматически
--
+
 requirements.txt
--
+
 README.md
--
+
 
 
 
