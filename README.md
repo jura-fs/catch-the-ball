@@ -32,8 +32,9 @@
 
 Сеть: 8 → 128 → 128 → 3 (ReLU, Identity на выходе).
 
+
 **Структура проекта**
-.
+-
 
 main.py               # запуск 
 -
@@ -48,7 +49,7 @@ checkpoints/          # чекпоинты (.tar), создаётся автом
 requirements.txt
 -
 README.md
-
+-
 
 
 
